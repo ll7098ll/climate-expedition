@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+*.pptx
+*.docx
+*.pdf
+*.json
+.env
+.env.*
+node_modules/
+__pycache__/
