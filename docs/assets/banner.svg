@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="기후 원정대 · Climate Expedition Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071822"/>
+      <stop offset="55%" stop-color="#0C2432"/>
+      <stop offset="100%" stop-color="#113140"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="86%" r="44%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+    <linearGradient id="ce-mark-bg" x1="4" y1="4" x2="68" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B3B52"/>
+      <stop offset="55%" stop-color="#0E5573"/>
+      <stop offset="100%" stop-color="#0C7489"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark (Climate Globe & Expedition Compass) -->
+  <g transform="translate(56, 62)">
+    <rect width="72" height="72" rx="19" fill="url(#ce-mark-bg)"/>
+    <rect x="1" y="1" width="70" height="70" rx="18" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.6"/>
+    <circle cx="36" cy="36" r="20" stroke="#E0F2FE" stroke-width="2" fill="#0EA5E9" fill-opacity="0.14"/>
+    <ellipse cx="36" cy="36" rx="9.5" ry="20" stroke="#7DD3FC" stroke-width="1.5"/>
+    <path d="M17 30H55M17 42H55" stroke="#7DD3FC" stroke-opacity="0.7" stroke-width="1.3"/>
+    <path d="M36 16V56" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.1"/>
+    <!-- Expedition Compass Needle -->
+    <path d="M47 23L39.5 39.5L32.5 32.5L47 23Z" fill="#FBBF24"/>
+    <path d="M25 49L32.5 32.5L39.5 39.5L25 49Z" fill="#F8FAFC" fill-opacity="0.88"/>
+    <circle cx="36" cy="36" r="2.6" fill="#0B2534"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 66)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">기후 원정대</text>
+    <rect x="184" y="9" width="166" height="24" rx="12" fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="267" y="25" fill="#7DD3FC" font-family="Pretendard, 'Malgun Gothic', monospace" font-size="11.5" font-weight="700" text-anchor="middle">3D 기후 탐험 · 6차시</text>
+    <text x="0" y="66" fill="#CBD5E1" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="14.5" font-weight="500">초등 5·6학년과 중학교 사회 수업 · 세계 10개 지역을 탐험하는 3D 기후 게임 &amp; 수업 패키지</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 186)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="164" height="36" rx="10" fill="#102C3C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="16" cy="18" r="4" fill="#38BDF8"/>
+    <text x="28" y="22.5" fill="#E2E8F0">세계 10개 지역 3D 탐험</text>
+
+    <rect x="174" y="0" width="174" height="36" rx="10" fill="#102C3C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="190" cy="18" r="4" fill="#F59E0B"/>
+    <text x="202" y="22.5" fill="#E2E8F0">12개월 기온·강수량 분석</text>
+
+    <rect x="358" y="0" width="174" height="36" rx="10" fill="#102C3C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="374" cy="18" r="4" fill="#34D399"/>
+    <text x="386" y="22.5" fill="#E2E8F0">PPT 90장 · 워크북 28면</text>
+
+    <rect x="542" y="0" width="182" height="36" rx="10" fill="#102C3C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="558" cy="18" r="4" fill="#7DD3FC"/>
+    <text x="570" y="22.5" fill="#E2E8F0">무가입 웹 · 오프라인 ZIP</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5">Three.js 3D · 10 World Regions · 6 Lessons · PPTX + PDF/DOCX + KML · GitHub Pages</text>
+
+  <!-- Right Stylized Climograph & Expedition Card -->
+  <g transform="translate(812, 46)">
+    <rect width="332" height="228" rx="14" fill="#0B2230" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.2"/>
+    <rect x="14" y="14" width="304" height="26" rx="7" fill="#123042"/>
+    <circle cx="28" cy="27" r="3.8" fill="#38BDF8"/>
+    <text x="39" y="31" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">CLIMOGRAPH · DARWIN vs SIWA</text>
+    <text x="306" y="31" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700">v1.0.1</text>
+
+    <!-- Chart Frame -->
+    <rect x="14" y="50" width="304" height="114" rx="9" fill="#081A25" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <line x1="28" y1="80" x2="304" y2="80" stroke="#FFFFFF" stroke-opacity="0.06" stroke-dasharray="3 3"/>
+    <line x1="28" y1="110" x2="304" y2="110" stroke="#FFFFFF" stroke-opacity="0.06" stroke-dasharray="3 3"/>
+    <line x1="28" y1="140" x2="304" y2="140" stroke="#FFFFFF" stroke-opacity="0.12"/>
+
+    <!-- Monthly Rainfall Bars (Darwin wet Dec-Mar, dry Jul) -->
+    <rect x="34" y="88" width="14" height="52" rx="3" fill="#0EA5E9" fill-opacity="0.72"/>
+    <rect x="56" y="94" width="14" height="46" rx="3" fill="#0EA5E9" fill-opacity="0.68"/>
+    <rect x="78" y="102" width="14" height="38" rx="3" fill="#0EA5E9" fill-opacity="0.62"/>
+    <rect x="100" y="122" width="14" height="18" rx="3" fill="#38BDF8" fill-opacity="0.5"/>
+    <rect x="122" y="133" width="14" height="7" rx="2" fill="#38BDF8" fill-opacity="0.35"/>
+    <rect x="144" y="136" width="14" height="4" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+    <rect x="166" y="137" width="14" height="3" rx="1.5" fill="#F59E0B"/>
+    <rect x="188" y="135" width="14" height="5" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+    <rect x="210" y="130" width="14" height="10" rx="2" fill="#38BDF8" fill-opacity="0.45"/>
+    <rect x="232" y="120" width="14" height="20" rx="3" fill="#38BDF8" fill-opacity="0.55"/>
+    <rect x="254" y="106" width="14" height="34" rx="3" fill="#0EA5E9" fill-opacity="0.68"/>
+    <rect x="276" y="92" width="14" height="48" rx="3" fill="#0EA5E9" fill-opacity="0.75"/>
+
+    <!-- Temperature Curve -->
+    <path d="M41 78 C75 76, 110 82, 151 94 C180 100, 212 86, 283 76" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="173" cy="96" r="4" fill="#F59E0B" stroke="#081A25" stroke-width="1.5"/>
+    <rect x="150" y="57" width="46" height="16" rx="4" fill="#F59E0B" fill-opacity="0.22" stroke="#FBBF24" stroke-opacity="0.6"/>
+    <text x="173" y="68.5" text-anchor="middle" fill="#FDE68A" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="9" font-weight="700">7월 건기</text>
+
+    <!-- Month Labels -->
+    <text x="41" y="155" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">1</text>
+    <text x="107" y="155" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">4</text>
+    <text x="173" y="155" text-anchor="middle" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700">7</text>
+    <text x="239" y="155" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">10</text>
+    <text x="283" y="155" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">12</text>
+
+    <!-- Region Pills Footer -->
+    <g transform="translate(14, 176)" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="70" height="22" rx="6" fill="#123244" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="35" y="14.5" text-anchor="middle" fill="#BAE6FD">싱가포르</text>
+      <rect x="78" y="0" width="60" height="22" rx="6" fill="#123244" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="108" y="14.5" text-anchor="middle" fill="#FDE68A">다윈</text>
+      <rect x="146" y="0" width="60" height="22" rx="6" fill="#123244" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="176" y="14.5" text-anchor="middle" fill="#FDE68A">시와</text>
+      <rect x="214" y="0" width="90" height="22" rx="6" fill="#123244" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="259" y="14.5" text-anchor="middle" fill="#A7F3D0">쿠스코 외 6곳</text>
+    </g>
+    <text x="16" y="216" fill="#94A3B8" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="10.2">열두 달 기후 근거로 첫 예상을 다시 판단하는 3D 탐구</text>
+  </g>
+</svg>
